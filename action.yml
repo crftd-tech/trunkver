@@ -22,7 +22,7 @@ outputs:
     description: The TrunkVer
 runs:
   using: docker
-  image: 'docker://ghcr.io/crftd-tech/trunkver@sha256:8dbb946be664f22ab7443fd28fb3a1aaca0c85129fea95622389cf021923b1d4'
+  image: 'docker://ghcr.io/crftd-tech/trunkver@sha256:03ed01ac1ea5852c96a5d33d57e9b4ab9bcfafc0993ac8527cb6ae45f485ec10'
   entrypoint: /bin/sh
   args:
     - -xeu
